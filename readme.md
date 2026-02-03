@@ -3,7 +3,7 @@
 
 This project is a minimal genetic algorithm that evolves random character sequences into a target string. It's written in pure Python with zero dependencies.
 
-### 🧬 How It Works
+### 🧬 How It Works ?
 
 The algorithm simulates evolution:
 
